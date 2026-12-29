@@ -12,7 +12,7 @@
     "jquery-sparkline": "^2.4.0",
     "jquery-ui-dist": "^1.13.3",
     "jquery.quicksearch": "^2.4.0",
-    "jquery-validation": "^1.22.1",
+    "jquery-validation": "^1.23.0",
     "jtimeout": "^3.2.0",
     "knockout": "^3.5.3",
     "multiselect": "^0.9.12",
